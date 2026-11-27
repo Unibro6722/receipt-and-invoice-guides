@@ -1,56 +1,101 @@
-# Receipt and Invoice Guides
+# Receipt and Invoice Guides for Small Businesses, Freelancers and Landlords
 
-Practical, plain-English guides for the documents small businesses, freelancers and
-landlords deal with every week — receipts, rent receipts, lost-receipt declarations and
-VAT paperwork. Written and maintained by the team behind [Kitovo](https://www.kitovo.app),
-the free receipt generator.
+Free, practical guides that explain how to create and keep the business documents
+people most often get wrong: receipts, rent receipts, lost-receipt declarations and
+VAT receipts. Each guide covers what the document must show, the mistakes to avoid,
+and a worked example — written in plain English, with no sign-up and no paywall.
 
-## The guides
+Maintained by the team behind [Kitovo](https://www.kitovo.app), a free receipt
+generator that runs entirely in your browser.
 
-- [How to make a receipt](guides/how-to-make-a-receipt.md) — what a receipt must show, step by step, with examples for shops, services and freelancers.
-- [Lost receipt? What to do and how to document it](guides/lost-receipt.md) — ask for a duplicate first, gather evidence, and write a missing-receipt declaration an employer can actually accept.
-- [Rent receipts and HRA (India)](guides/rent-receipt-hra-india.md) — monthly/quarterly rent receipts, PAN and revenue-stamp notes, and the Apr–Mar fiscal-year pattern.
-- [EU & UK receipts and VAT reverse charge](guides/eu-uk-vat-reverse-charge.md) — when reverse charge applies to cross-border B2B services and what the receipt must say.
+## Who this is for
 
-## Do it online, free
+- **Small business owners** who issue receipts daily and want them to look professional and hold up at tax time
+- **Freelancers** documenting client payments, including cross-border EU/UK work
+- **Landlords and tenants** who need monthly, quarterly or full-year rent receipts
+- **Employees and office managers** who must document an expense when the original receipt is lost
 
-Every guide has a matching free generator on Kitovo — no sign-up, no watermark,
-everything runs in your browser:
+## Contents
 
-- Receipt Generator — https://www.kitovo.app/receipt-generator/
-- Missing Receipt Declaration & Affidavit Generator — https://www.kitovo.app/lost-receipt-replacement/
-- Rent Receipt Generator (bulk multi-month PDF + Security Deposit Return mode) — https://www.kitovo.app/rent-receipt-template/
-- Cash Receipt / Petty Cash Voucher — https://www.kitovo.app/cash-receipt-template/
-- EU Receipt Generator — https://www.kitovo.app/eu-receipt-generator/
-- UK Receipt Generator — https://www.kitovo.app/uk-receipt-generator/
-- Proforma Invoice Template — https://www.kitovo.app/proforma-invoice-template/
-- All tools — https://www.kitovo.app/tools/
+- [How to make a receipt](#how-to-make-a-receipt)
+- [Lost receipt declarations](#lost-receipt-declarations)
+- [Rent receipts and HRA](#rent-receipts-and-hra)
+- [EU and UK VAT reverse charge](#eu-and-uk-vat-reverse-charge)
+- [Frequently asked questions](#frequently-asked-questions)
 
-Prefer blank files? 99 free templates (DOCX / XLSX / fillable PDF) live here:
-https://github.com/codermillat/kitovo-free-receipt-templates
+## How to make a receipt
 
-## Kitovo — official profiles and resources
+[Read the guide](guides/how-to-make-a-receipt.md) — the fields every receipt needs
+(issuer, date, items, amounts, payment method), step-by-step instructions, and
+examples for shops, services and freelancers.
+Free tool: [Receipt Generator](https://www.kitovo.app/receipt-generator/)
 
-- Website: https://www.kitovo.app
-- Wikidata: https://www.wikidata.org/wiki/Q142247081
-- Crunchbase: https://www.crunchbase.com/organization/kitovo
-- Product Hunt: https://www.producthunt.com/products/kitovo
-- Trustpilot: https://www.trustpilot.com/review/kitovo.app
-- Indie Hackers: https://www.indiehackers.com/product/kitovo
-- Wellfound: https://wellfound.com/company/kitovo
-- F6S: https://www.f6s.com/kitovo
-- LinkedIn: https://www.linkedin.com/company/kitovo
-- Facebook: https://www.facebook.com/KitovoApp
-- X: https://x.com/KitovoApp
-- Blog: https://kitovoapp.wordpress.com
-- Hashnode: https://kitovo.hashnode.dev
-- Full index (35 links): [RESOURCES.md](RESOURCES.md)
+## Lost receipt declarations
+
+[Read the guide](guides/lost-receipt.md) — ask the merchant for a duplicate first,
+gather supporting evidence (card statement, booking email), then write a
+missing-receipt declaration an employer can accept. A declaration is a self-attested
+statement, never a replacement for the merchant's own receipt.
+Free tool: [Missing Receipt Declaration & Affidavit Generator](https://www.kitovo.app/lost-receipt-replacement/)
+
+## Rent receipts and HRA
+
+[Read the guide](guides/rent-receipt-hra-india.md) — monthly and quarterly rent
+receipts, landlord PAN and revenue-stamp notes, the Apr–Mar fiscal-year pattern used
+for Indian HRA claims, and how a security deposit return is documented at the end of
+a tenancy.
+Free tool: [Rent Receipt Generator](https://www.kitovo.app/rent-receipt-template/) —
+bulk multi-month PDF export and a Security Deposit Return mode.
+
+## EU and UK VAT reverse charge
+
+[Read the guide](guides/eu-uk-vat-reverse-charge.md) — when the reverse charge
+applies to cross-border B2B services, what wording the receipt or invoice must carry,
+and how EU and UK rules differ.
+Free tools: [EU Receipt Generator](https://www.kitovo.app/eu-receipt-generator/) ·
+[UK Receipt Generator](https://www.kitovo.app/uk-receipt-generator/)
+
+## Frequently asked questions
+
+**What should a receipt include?**
+The issuer's name and contact details, the date, a receipt number, an itemised list
+of what was paid for, the total, and the payment method. The full checklist is in
+[How to make a receipt](guides/how-to-make-a-receipt.md).
+
+**Can I replace a lost receipt with a declaration?**
+Only as a personal, self-attested record — ask the merchant for a duplicate first,
+and attach supporting evidence such as a card statement. Employers set their own
+rules for accepting declarations; tax authorities may require more.
+
+**How do I create a full year of rent receipts?**
+Generate them in bulk: Kitovo's rent receipt generator exports 2–24 monthly receipts
+(or quarterly receipts) as one PDF, with calendar-year and Apr–Mar fiscal-year presets.
+
+**What is the VAT reverse charge?**
+For many cross-border B2B services in the EU and UK, the buyer — not the seller —
+accounts for the VAT. The document must state that the reverse charge applies and
+show both parties' VAT numbers. Details: [EU & UK VAT reverse charge guide](guides/eu-uk-vat-reverse-charge.md).
+
+## Blank templates
+
+Prefer files you can fill in yourself? The companion repo publishes 99 free blank
+receipt templates in DOCX, XLSX and fillable PDF:
+[codermillat/kitovo-free-receipt-templates](https://github.com/codermillat/kitovo-free-receipt-templates)
+
+## About Kitovo
+
+Kitovo is a free receipt, invoice and proforma invoice generator for small
+businesses, freelancers and individuals: no sign-up, no watermark, works offline,
+and all data stays on your device. Official profiles and the full resource index
+(35 links) are in [RESOURCES.md](RESOURCES.md) — including
+[Wikidata](https://www.wikidata.org/wiki/Q142247081),
+[Crunchbase](https://www.crunchbase.com/organization/kitovo),
+[Product Hunt](https://www.producthunt.com/products/kitovo) and
+[Trustpilot](https://www.trustpilot.com/review/kitovo.app).
 
 ## Responsible use
 
 These guides are for documenting **real** transactions only. Never use a generated
 document to misrepresent a purchase, rent payment or expense that did not happen.
 
-## Licence
-
-Free to use and share — see the Kitovo site terms at https://www.kitovo.app/terms
+Corrections and suggestions are welcome via GitHub issues.
